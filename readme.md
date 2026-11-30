@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Per Hejndorf
+# 👋 Hi, I'm Per Hejndorf aka Kreaton
 
 Retired IT veteran, now building apps with AI-assisted "vibe coding" — ideas turn into working software faster than ever.
 
