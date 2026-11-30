@@ -15,7 +15,7 @@ Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'
 
 ## 💛 Check out my pet projects
 
-- Blazor WebAssemply Apps: https://kreaton.github.io/WebApplications
+- Blazor WebAssembly Apps: https://kreaton.github.io/WebApplications
 - Windows .Net Apps: https://kreaton.github.io/WindowsApps/
 
 
@@ -34,4 +34,4 @@ Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'
 
 ### 📫 Reach me
 
-Find me on [mail](kreaton@hejndorf.dk)
+Find me on [mail](mailto:kreaton@hejndorf.dk)
