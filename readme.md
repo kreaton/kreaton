@@ -1,0 +1,37 @@
+# 👋 Hi, I'm Per Hejndorf
+
+Retired IT veteran, now building apps with AI-assisted "vibe coding" — ideas turn into working software faster than ever.
+
+Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'm still at the keyboard. 
+
+🔗 [LinkedIn](https://www.linkedin.com/in/phejndorf/)
+
+---
+
+## 🚀 What I'm Into Now
+
+- Building apps with heavy use of vibe coding and AI
+- Exploring how LLMs and agentic tools reshape software development
+
+## 💛 Check out my pet projects
+
+- Blazor WebAssemply Apps: https://kreaton.github.io/WebApplications
+- Windows .Net Apps: https://kreaton.github.io/WindowsApps/
+
+
+## 🕰️ A Long Ride Through Computing
+
+| Era | Stack |
+| --- | --- |
+| Late 1970s | Commodore PET, BASIC, 6502 assembler |
+| Early 1980s | TRS-80 |
+| Late 1980s | COBOL on MVS, S/360 assembler, Pascal, C, Windows 3, SAS |
+| Early 1990s | S/36, AS/400, RPG |
+| Late 1990s | Windows NT, Linux, IIS, HTML & ASP |
+| 2000 onwards | .NET, C#, WPF, PHP, SQL Server, Java, PowerShell, SAS |
+| Recent years | Mobile, Big Data, Business Intelligence, Power BI, Azure Cloud, DevOps |
+| Today | AI-assisted development and vibe coding |
+
+### 📫 Reach me
+
+Find me on [mail](kreaton@hejndorf.dk)
