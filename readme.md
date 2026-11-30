@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Per Hejndorf aka Kreaton
 
-Retired IT veteran, now building apps with AI-assisted "vibe coding" — ideas turn into working software faster than ever.
+Retired IT veteran, now building apps with AI-assisted vibe coding — my new bestie, Claude - and ideas turn into working software faster than ever.
 
 Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'm still at the keyboard. 
 
@@ -12,11 +12,12 @@ Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'
 
 - Building apps with heavy use of vibe coding and AI
 - Exploring how LLMs and agentic tools reshape software development
+- Building all the stuff I've dreamt of for years, but never had the time and/or skills to do
 
-## 💛 Check out my pet projects
+## 💛 Check out my pet projects (all OSS with MIT license) 
 
-- Blazor WebAssembly Apps: https://kreaton.github.io/WebApplications
-- Windows .Net Apps: https://kreaton.github.io/WindowsApps/
+- Blazor WebAssembly Apps: https://kreaton.github.io/WebApplications - can be run from GitHub pages
+- Windows .Net Apps: https://kreaton.github.io/WindowsApps/ - can be installed from Github releases
 
 
 ## 🕰️ A Long Ride Through Computing
