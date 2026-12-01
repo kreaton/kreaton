@@ -33,6 +33,8 @@ Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'
 | Recent years | Mobile, Big Data, Business Intelligence, Power BI, Azure Cloud, DevOps |
 | Today | AI-assisted development and vibe coding |
 
+My old WordPress blog: https://phejndorf.wordpress.com/
+
 ### 📫 Reach me
 
 Find me on [mail](mailto:kreaton@hejndorf.dk)
