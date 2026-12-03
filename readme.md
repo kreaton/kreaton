@@ -18,6 +18,7 @@ Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'
 
 - Blazor WebAssembly Apps: https://kreaton.github.io/WebApplications - can be run from GitHub pages
 - Windows .Net Apps: https://kreaton.github.io/WindowsApps/ - can be installed from Github releases
+- And not least the KidsGames (Webassembly): https://kreaton.github.io/KidsGames/
 
 If you enjoy and appreciate my free software then you can show it by buying me a coffee ☺️
 
