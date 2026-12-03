@@ -6,6 +6,8 @@ Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'
 
 🔗 [LinkedIn](https://www.linkedin.com/in/phejndorf/)
 
+<a href="https://www.buymeacoffee.com/phejndorf" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 ---
 
 ## 🚀 What I'm Into Now
