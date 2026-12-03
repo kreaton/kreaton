@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Per Hejndorf aka Kreaton
 
-Retired IT veteran, now building apps with AI-assisted vibe coding - my new bestie, Claude - and ideas turn into working software faster than ever.
+Retired IT veteran, now building apps with AI-assisted vibe coding - my new bestie, Claude - and turn creative ideas into working software faster than ever.
 
 Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'm still at the keyboard. 
 
