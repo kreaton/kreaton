@@ -21,7 +21,7 @@ Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'
 
 If you enjoy and appreciate my free software then you can show it by buying me a coffee ☺️
 
-<a href="https://www.buymeacoffee.com/phejndorf" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 30px !important;width: 117px !important;" ></a>
+<a href="https://www.buymeacoffee.com/phejndorf" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 40px !important;width: 145px !important;" ></a>
 
 ## 🕰️ A Long Ride Through Computing
 
