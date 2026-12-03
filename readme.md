@@ -6,8 +6,6 @@ Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'
 
 🔗 [LinkedIn](https://www.linkedin.com/in/phejndorf/)
 
-<a href="https://www.buymeacoffee.com/phejndorf" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
-
 ---
 
 ## 🚀 What I'm Into Now
@@ -21,6 +19,9 @@ Nearly five decades after writing my first lines of BASIC on a Commodore PET, I'
 - Blazor WebAssembly Apps: https://kreaton.github.io/WebApplications - can be run from GitHub pages
 - Windows .Net Apps: https://kreaton.github.io/WindowsApps/ - can be installed from Github releases
 
+If you enjoy and appreciate my free software then you can show it by buying me a coffee ☺️
+
+<a href="https://www.buymeacoffee.com/phejndorf" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 ## 🕰️ A Long Ride Through Computing
 
